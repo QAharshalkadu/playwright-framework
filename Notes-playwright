@@ -1,0 +1,14 @@
+
+test.only('displaying links except language links', async({page})=>{
+  await page.goto('http://google.com')
+  
+  const specificLinks = await page.locator('a:not(#SIvCoba a)').all()
+  console.log('No of Language Links:', specificLinks.length)
+  
+  console.log('================other Links=================')
+  for(let specificLink of specificLinks)
+  {
+    const specificLinkName = await specificLink.textContent()
+    console.log(specificLinkName)
+  }
+})

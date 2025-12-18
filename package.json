@@ -3,13 +3,25 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "specfile": "npx playwright test example.spec.ts --project=chromium --headed",
+    "verifyTitle": "npx playwright test verifyTitle.spec.ts --project=chromium --headed",
+    "links": "npx playwright test HandleLinks --project=chromium --headed",
+    "checkbox": "npx playwright test HandleCheckBox --project=chromium --headed",
+    "radioButton": "npx playwright test HandleRadioButton --project=chromium --headed",
+    "alerts": "npx playwright test HandleAlerts --project=chromium --headed",
+    "dropdown": "npx playwright test Dropdownlist.spec.ts --project=chromium --headed",
+    "actions": "npx playwright test Actions.spec.ts --project=chromium --headed"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.55.1",
-    "@types/node": "^24.6.2"
+    "@types/node": "^24.6.2",
+    "playwright": "^1.55.1",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.9.3"
   }
 }
